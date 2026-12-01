@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/692752697b7e2b8c759ad768.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/9306587ae1511d2b47d01ea0.svg" />
-    <img alt="World of Tanks Cheats banner" src="https://designreadme.top/assets/9306587ae1511d2b47d01ea0.svg" width="100%" />
-  </picture>
-</p>
 
 <div align="center">
 
